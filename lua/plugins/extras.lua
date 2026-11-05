@@ -1,14 +1,18 @@
 return {
   -- Supermaven AI completion
+  -- <Tab>    accept the inline suggestion (falls back to a normal <Tab>)
+  -- <C-j>    accept up to the next word
+  -- <C-]>    clear the current suggestion
   {
     "supermaven-inc/supermaven-nvim",
     event = "InsertEnter",
     opts = {
       keymaps = {
         accept_suggestion = "<Tab>",
-        clear_suggestion = "<C-]>",
         accept_word = "<C-j>",
+        clear_suggestion = "<C-]>",
       },
+      ignore_filetypes = { "bigfile", "snacks_input", "snacks_notif" },
     },
   },
 

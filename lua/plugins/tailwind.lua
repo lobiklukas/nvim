@@ -7,9 +7,6 @@ return {
           settings = {
             tailwindCSS = {
               experimental = {
-                configFile = {
-                  ["src/css/theme.css"] = "src/**",
-                },
                 classRegex = {
                   "cva\\(([^)]*)\\)",
                   "[\"'`]([^\"'`]*).*?[\"'`]",
